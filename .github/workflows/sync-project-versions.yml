@@ -1,0 +1,72 @@
+name: Sync Flagship Project Versions
+
+on:
+  schedule:
+    - cron: "17 5 */2 * *"
+  repository_dispatch:
+    types:
+      - sync-versions
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview fetched versions in job summary without committing or pushing changes"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-project-versions
+  cancel-in-progress: false
+
+jobs:
+  sync-versions:
+    name: Fetch CSPA & rusty-desktop-icons Versions and Patch Assets/README
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Node.js 26 LTS
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "26"
+
+      - name: Run version patcher unit & round-trip tests
+        run: node --test .github/scripts/sync-versions.test.mjs
+
+      - name: Fetch live versions from GitHub Releases, PyPI & crates.io and patch assets/README
+        id: sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+        run: |
+          if [ "${DRY_RUN}" = "true" ]; then
+            node .github/scripts/sync-versions.mjs --dry-run
+          else
+            node .github/scripts/sync-versions.mjs
+          fi
+
+      - name: Commit and push updated versions if changed
+        if: ${{ steps.sync.outputs.changed == 'true' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        env:
+          CSPA_VER: ${{ steps.sync.outputs.cspa_version }}
+          RDI_VER: ${{ steps.sync.outputs.rdi_version }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/card-cspa.svg assets/card-rusty-desktop-icons.svg
+          if git diff --cached --quiet; then
+            echo "No staged changes after verification."
+            exit 0
+          fi
+          git commit -m "chore(versions): sync CSPA ${CSPA_VER} & rusty-desktop-icons ${RDI_VER}"
+          git pull --rebase origin main
+          git push origin HEAD:main

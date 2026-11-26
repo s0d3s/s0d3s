@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="296" viewBox="0 0 920 296" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">SoDeS (@s0d3s) — Systems, Trading Platform &amp; DevOps Architect · Team Lead · Native OSS</title>
+  <desc id="hero-desc">Principal engineering banner for SoDeS (@s0d3s): Systems Architect, Trading Platform Architect, Engineering Team Lead, Quantitative Data Scientist, and DevOps Architect building zero-overhead Rust, C++, Python, and full-stack web systems.</desc>
+  <defs>
+    <clipPath id="monolithClip">
+      <rect x="2" y="2" width="916" height="292" rx="18" />
+    </clipPath>
+    <linearGradient id="monolithBg" x1="0" y1="0" x2="0" y2="296" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D13" />
+      <stop offset="100%" stop-color="#050507" />
+    </linearGradient>
+    <radialGradient id="amberAura" cx="76%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22" />
+      <stop offset="52%" stop-color="#F43F5E" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#050507" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="iceAura" cx="24%" cy="12%" r="46%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#050507" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="specularRim" x1="64" y1="0" x2="856" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050507" stop-opacity="0" />
+      <stop offset="30%" stop-color="#F8FAFC" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.86" />
+      <stop offset="100%" stop-color="#050507" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="cellRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0" />
+      <stop offset="35%" stop-color="#F8FAFC" stop-opacity="0.18" />
+      <stop offset="70%" stop-color="#F59E0B" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="roleGradient" x1="38" y1="0" x2="590" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="46%" stop-color="#FDE68A" />
+      <stop offset="86%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.35" />
+      <stop offset="45%" stop-color="#FBBF24" />
+      <stop offset="82%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+    <linearGradient id="waveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="archGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Abyssal Monolith Surface -->
+  <g clip-path="url(#monolithClip)">
+    <rect x="2" y="2" width="916" height="292" fill="url(#monolithBg)" />
+    <rect x="2" y="2" width="916" height="292" fill="url(#archGrid)" />
+    <rect x="2" y="2" width="916" height="292" fill="url(#iceAura)" />
+    <rect x="2" y="2" width="916" height="292" fill="url(#amberAura)" />
+  </g>
+  <rect x="2" y="2" width="916" height="292" rx="18" fill="none" stroke="#242733" stroke-width="1.5" />
+  <rect x="3.5" y="3.5" width="913" height="289" rx="16.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1" />
+  <path d="M 64 2.5 L 856 2.5" stroke="url(#specularRim)" stroke-width="2" />
+
+  <!-- Top Console Pill -->
+  <rect x="38" y="28" width="336" height="28" rx="14" fill="#15110B" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="55" cy="42" r="4" fill="#FBBF24">
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="55" cy="42" r="4" fill="none" stroke="#F59E0B" stroke-width="1.2">
+    <animate attributeName="r" values="4;8.5;4" dur="2.8s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.6;0;0.6" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="68" y="46" fill="#FDE68A" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.05">S0D3S.GITHUB.IO // PRINCIPAL HUB</text>
+
+  <!-- Identity & Principal Positioning -->
+  <text x="38" y="100" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="39" font-weight="800" letter-spacing="-1">SoDeS <tspan fill="#94A3B8" font-size="24" font-weight="600" letter-spacing="-0.3">(@s0d3s)</tspan></text>
+  <text x="38" y="131" fill="url(#roleGradient)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">Systems, Trading Platform &amp; DevOps Architect · Team Lead</text>
+  <text x="38" y="157" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500">Quant Data Scientist · Zero-Overhead Rust, C++, Python &amp; Full-Stack Web</text>
+
+  <!-- Right Architectural Telemetry & Signal Scope Module -->
+  <g transform="translate(652, 28)">
+    <rect x="0" y="0" width="230" height="142" rx="13" fill="#090B10" fill-opacity="0.92" stroke="#252836" stroke-width="1.2" />
+    <path d="M 18 0.6 L 212 0.6" stroke="url(#cellRim)" stroke-width="1.2" />
+    <text x="14" y="20" fill="#F59E0B" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.7">ALPHA &amp; THROUGHPUT</text>
+    <rect x="176" y="9" width="40" height="15" rx="7.5" fill="#17130B" stroke="#F59E0B" stroke-opacity="0.45" />
+    <text x="196" y="19.5" text-anchor="middle" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="8.5" font-weight="700">LIVE</text>
+
+    <line x1="14" y1="30" x2="216" y2="30" stroke="#FFFFFF" stroke-opacity="0.06" />
+    <line x1="14" y1="74" x2="216" y2="74" stroke="#FFFFFF" stroke-opacity="0.05" stroke-dasharray="3 3" />
+    <line x1="14" y1="116" x2="216" y2="116" stroke="#FFFFFF" stroke-opacity="0.06" />
+
+    <!-- Quantized Spectrum Bars -->
+    <g fill="#F59E0B" fill-opacity="0.18">
+      <rect x="20" y="84" width="6" height="32" rx="2" />
+      <rect x="34" y="68" width="6" height="48" rx="2" />
+      <rect x="48" y="76" width="6" height="40" rx="2" />
+      <rect x="62" y="54" width="6" height="62" rx="2" />
+      <rect x="76" y="62" width="6" height="54" rx="2" />
+      <rect x="90" y="44" width="6" height="72" rx="2" />
+      <rect x="104" y="58" width="6" height="58" rx="2" />
+      <rect x="118" y="48" width="6" height="68" rx="2" />
+      <rect x="132" y="66" width="6" height="50" rx="2" />
+      <rect x="146" y="40" width="6" height="76" rx="2" />
+      <rect x="160" y="52" width="6" height="64" rx="2" />
+      <rect x="174" y="60" width="6" height="56" rx="2" />
+      <rect x="188" y="46" width="6" height="70" rx="2" />
+      <rect x="202" y="64" width="6" height="52" rx="2" />
+    </g>
+
+    <!-- Primary Low-Latency Signal Trace -->
+    <path d="M 16 92 C 36 88, 48 56, 68 58 C 88 60, 92 42, 112 52 C 130 62, 138 38, 154 42 C 172 46, 182 62, 196 48 L 214 54 L 214 116 L 16 116 Z" fill="url(#waveFill)" />
+    <path d="M 16 92 C 36 88, 48 56, 68 58 C 88 60, 92 42, 112 52 C 130 62, 138 38, 154 42 C 172 46, 182 62, 196 48 L 214 54" fill="none" stroke="url(#waveStroke)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 16 98 C 40 96, 56 76, 80 78 C 104 80, 120 64, 148 68 C 174 72, 192 60, 214 66" fill="none" stroke="#F8FAFC" stroke-opacity="0.42" stroke-width="1.2" stroke-dasharray="4 3" />
+
+    <circle cx="154" cy="42" r="3.5" fill="#FDE68A" stroke="#F59E0B" stroke-width="1.5" />
+    <circle cx="196" cy="48" r="3.5" fill="#FB7185" />
+
+    <text x="115" y="133" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="9.4" font-weight="600" letter-spacing="0.35">TRADING<tspan fill="#64748B"> &#183; </tspan>QUANT<tspan fill="#64748B"> &#183; </tspan>ARCH<tspan fill="#64748B"> &#183; </tspan>SRE</text>
+  </g>
+
+  <!-- 4-Cell Generalized Principal Thesis Strip -->
+  <g transform="translate(38, 190)">
+    <!-- Cell 1 -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="202" height="76" rx="11" fill="#0B0D14" fill-opacity="0.95" stroke="#222532" stroke-width="1.2" />
+      <path d="M 16 0.6 L 186 0.6" stroke="url(#cellRim)" stroke-width="1.2" />
+      <text x="16" y="33" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="800" letter-spacing="-0.5">140k+ <tspan fill="#FBBF24">Installs</tspan></text>
+      <text x="16" y="55" fill="#9CA3AF" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="500">Monthly OSS · 340+ Dep. Repos</text>
+    </g>
+    <!-- Cell 2 -->
+    <g transform="translate(214, 0)">
+      <rect x="0" y="0" width="202" height="76" rx="11" fill="#0B0D14" fill-opacity="0.95" stroke="#222532" stroke-width="1.2" />
+      <path d="M 16 0.6 L 186 0.6" stroke="url(#cellRim)" stroke-width="1.2" />
+      <text x="16" y="33" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="800" letter-spacing="-0.5">Zero-<tspan fill="#FBBF24">Overhead</tspan></text>
+      <text x="16" y="55" fill="#9CA3AF" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="500">0-Alloc Hot Paths · Low Latency</text>
+    </g>
+    <!-- Cell 3 -->
+    <g transform="translate(428, 0)">
+      <rect x="0" y="0" width="202" height="76" rx="11" fill="#0B0D14" fill-opacity="0.95" stroke="#222532" stroke-width="1.2" />
+      <path d="M 16 0.6 L 186 0.6" stroke="url(#cellRim)" stroke-width="1.2" />
+      <text x="16" y="33" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="800" letter-spacing="-0.5">Polyglot <tspan fill="#FBBF24">Core</tspan></text>
+      <text x="16" y="55" fill="#9CA3AF" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="500">Rust · C++ · Python · Web UI</text>
+    </g>
+    <!-- Cell 4 -->
+    <g transform="translate(642, 0)">
+      <rect x="0" y="0" width="202" height="76" rx="11" fill="#0B0D14" fill-opacity="0.95" stroke="#222532" stroke-width="1.2" />
+      <path d="M 16 0.6 L 186 0.6" stroke="url(#cellRim)" stroke-width="1.2" />
+      <text x="16" y="33" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="800" letter-spacing="-0.5">0 → <tspan fill="#FBBF24">Production</tspan></text>
+      <text x="16" y="55" fill="#9CA3AF" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="500">Architecture · Team Lead · SRE</text>
+    </g>
+  </g>
+</svg>

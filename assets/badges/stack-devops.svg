@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="26" viewBox="0 0 268 26" role="img" aria-label="DevOps &amp; Platform SRE &#8212; Linux, Docker Containers, CI/CD, OIDC, and Observability">
+  <title>DevOps &amp; Platform SRE &#8212; Linux, Docker Containers, CI/CD, OIDC, and Observability</title>
+  <defs>
+    <clipPath id="c_stackdevopssvg">
+      <rect x="0.75" y="0.75" width="266.5" height="24.5" rx="6" />
+    </clipPath>
+    <linearGradient id="r_stackdevopssvg" x1="8" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0" />
+      <stop offset="38%" stop-color="#F8FAFC" stop-opacity="0.22" />
+      <stop offset="72%" stop-color="#94A3B8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#c_stackdevopssvg)">
+    <rect x="0" y="0" width="106" height="26" fill="#090B10" />
+    <rect x="106" y="0" width="162" height="26" fill="#10121A" />
+    <line x1="106" y1="0" x2="106" y2="26" stroke="#262A38" stroke-width="1" />
+  </g>
+  <rect x="0.75" y="0.75" width="266.5" height="24.5" rx="6" fill="none" stroke="#252938" stroke-width="1.2" />
+  <line x1="10" y1="1" x2="258" y2="1" stroke="url(#r_stackdevopssvg)" stroke-width="1" />
+  <circle cx="11.5" cy="13" r="2.8" fill="#94A3B8" />
+  <text x="19.5" y="17" fill="#94A3B8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">DEVOPS &amp; SRE</text>
+  <text x="187" y="17" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">Linux<tspan fill="#64748B"> &#183; </tspan>Docker<tspan fill="#64748B"> &#183; </tspan>CI/CD</text>
+</svg>

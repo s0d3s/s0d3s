@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="159" height="28" viewBox="0 0 159 28" role="img" aria-label="Rust Crates by s0d3s on crates.io">
+  <title>Rust Crates by s0d3s on crates.io</title>
+  <defs>
+    <clipPath id="c_cratessvg">
+      <rect x="0.75" y="0.75" width="157.5" height="26.5" rx="6" />
+    </clipPath>
+    <linearGradient id="r_cratessvg" x1="8" y1="0" x2="151" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0" />
+      <stop offset="38%" stop-color="#F8FAFC" stop-opacity="0.22" />
+      <stop offset="72%" stop-color="#F59E0B" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#c_cratessvg)">
+    <rect x="0" y="0" width="94" height="28" fill="#090B10" />
+    <rect x="94" y="0" width="65" height="28" fill="#141722" />
+    <line x1="94" y1="0" x2="94" y2="28" stroke="#262A38" stroke-width="1" />
+  </g>
+  <rect x="0.75" y="0.75" width="157.5" height="26.5" rx="6" fill="none" stroke="#2E3244" stroke-width="1.2" />
+  <line x1="10" y1="1" x2="149" y2="1" stroke="url(#r_cratessvg)" stroke-width="1" />
+  <circle cx="12" cy="14" r="3" fill="#F8FAFC" />
+  <text x="21" y="18" fill="#94A3B8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">crates.io</text>
+  <text x="126.5" y="18" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">@s0d3s</text>
+</svg>

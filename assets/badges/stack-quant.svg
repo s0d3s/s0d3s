@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="26" viewBox="0 0 268 26" role="img" aria-label="Quantitative Data Science &amp; ML &#8212; Time-Series, Statistical Modeling, NumPy, and Real-Time DSP">
+  <title>Quantitative Data Science &amp; ML &#8212; Time-Series, Statistical Modeling, NumPy, and Real-Time DSP</title>
+  <defs>
+    <clipPath id="c_stackquantsvg">
+      <rect x="0.75" y="0.75" width="266.5" height="24.5" rx="6" />
+    </clipPath>
+    <linearGradient id="r_stackquantsvg" x1="8" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0" />
+      <stop offset="38%" stop-color="#F8FAFC" stop-opacity="0.22" />
+      <stop offset="72%" stop-color="#FBBF24" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#c_stackquantsvg)">
+    <rect x="0" y="0" width="93" height="26" fill="#090B10" />
+    <rect x="93" y="0" width="175" height="26" fill="#121520" />
+    <line x1="93" y1="0" x2="93" y2="26" stroke="#262A38" stroke-width="1" />
+  </g>
+  <rect x="0.75" y="0.75" width="266.5" height="24.5" rx="6" fill="none" stroke="#2A2E40" stroke-width="1.2" />
+  <line x1="10" y1="1" x2="258" y2="1" stroke="url(#r_stackquantsvg)" stroke-width="1" />
+  <circle cx="11.5" cy="13" r="2.8" fill="#FBBF24" />
+  <text x="19.5" y="17" fill="#94A3B8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">QUANT &amp; ML</text>
+  <text x="180.5" y="17" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">Time-Series<tspan fill="#64748B"> &#183; </tspan>Stat &amp; DSP</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="26" viewBox="0 0 210 26" role="img" aria-label="Data, Backend &amp; AI Languages &#8212; Python, SQL, and R">
+  <title>Data, Backend &amp; AI Languages &#8212; Python, SQL, and R</title>
+  <defs>
+    <clipPath id="c_stackpythonsvg">
+      <rect x="0.75" y="0.75" width="208.5" height="24.5" rx="6" />
+    </clipPath>
+    <linearGradient id="r_stackpythonsvg" x1="8" y1="0" x2="202" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0" />
+      <stop offset="38%" stop-color="#F8FAFC" stop-opacity="0.22" />
+      <stop offset="72%" stop-color="#F59E0B" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#c_stackpythonsvg)">
+    <rect x="0" y="0" width="86" height="26" fill="#090B10" />
+    <rect x="86" y="0" width="124" height="26" fill="#141722" />
+    <line x1="86" y1="0" x2="86" y2="26" stroke="#262A38" stroke-width="1" />
+  </g>
+  <rect x="0.75" y="0.75" width="208.5" height="24.5" rx="6" fill="none" stroke="#2E3244" stroke-width="1.2" />
+  <line x1="10" y1="1" x2="200" y2="1" stroke="url(#r_stackpythonsvg)" stroke-width="1" />
+  <circle cx="11.5" cy="13" r="2.8" fill="#F59E0B" />
+  <text x="19.5" y="17" fill="#94A3B8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">DATA &amp; AI</text>
+  <text x="148" y="17" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">Python<tspan fill="#71717A"> &#183; </tspan>SQL<tspan fill="#71717A"> &#183; </tspan>R</text>
+</svg>

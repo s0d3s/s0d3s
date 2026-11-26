@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="185" height="26" viewBox="0 0 185 26" role="img" aria-label="Systems Languages &#8212; Rust, C++, and C">
+  <title>Systems Languages &#8212; Rust, C++, and C</title>
+  <defs>
+    <clipPath id="c_stacksystemssvg">
+      <rect x="0.75" y="0.75" width="183.5" height="24.5" rx="6" />
+    </clipPath>
+    <linearGradient id="r_stacksystemssvg" x1="8" y1="0" x2="177" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0" />
+      <stop offset="38%" stop-color="#F8FAFC" stop-opacity="0.22" />
+      <stop offset="72%" stop-color="#F59E0B" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#c_stacksystemssvg)">
+    <rect x="0" y="0" width="74" height="26" fill="#090B10" />
+    <rect x="74" y="0" width="111" height="26" fill="#141722" />
+    <line x1="74" y1="0" x2="74" y2="26" stroke="#262A38" stroke-width="1" />
+  </g>
+  <rect x="0.75" y="0.75" width="183.5" height="24.5" rx="6" fill="none" stroke="#2E3244" stroke-width="1.2" />
+  <line x1="10" y1="1" x2="175" y2="1" stroke="url(#r_stacksystemssvg)" stroke-width="1" />
+  <circle cx="11.5" cy="13" r="2.8" fill="#F59E0B" />
+  <text x="19.5" y="17" fill="#94A3B8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">SYSTEMS</text>
+  <text x="129.5" y="17" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">Rust<tspan fill="#71717A"> &#183; </tspan>C++<tspan fill="#71717A"> &#183; </tspan>C</text>
+</svg>

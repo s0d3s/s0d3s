@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="178" viewBox="0 0 920 178" role="img" aria-labelledby="pillars-title pillars-desc">
+  <title id="pillars-title">Principal Engineering Practice — Architecture, Trading Platforms, Quantitative Data Science, and DevOps</title>
+  <desc id="pillars-desc">Four core practice pillars of SoDeS (@s0d3s): Systems Architect and Team Lead, Trading Platform Architect, Quantitative Data Scientist, and DevOps and Platform Architect.</desc>
+  <defs>
+    <linearGradient id="pCardBg" x1="0" y1="0" x2="0" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0F16" />
+      <stop offset="100%" stop-color="#06070B" />
+    </linearGradient>
+    <linearGradient id="pTopRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0" />
+      <stop offset="32%" stop-color="#F8FAFC" stop-opacity="0.22" />
+      <stop offset="68%" stop-color="#F59E0B" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Pillar 01 -->
+  <g transform="translate(2, 2)">
+    <rect x="0" y="0" width="221" height="174" rx="14" fill="url(#pCardBg)" stroke="#242734" stroke-width="1.4" />
+    <path d="M 18 0.7 L 203 0.7" stroke="url(#pTopRim)" stroke-width="1.5" />
+    <text x="16" y="28" fill="#F59E0B" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.7">01 // ARCHITECTURE &amp; LEAD</text>
+    <text x="16" y="53" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.2" font-weight="700" letter-spacing="-0.2">Systems &amp; Team Lead</text>
+    <text x="16" y="77" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">0-to-1 distributed &amp; native</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">systems, strict ABI contracts,</text>
+    <text x="16" y="111" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">and engineering leadership.</text>
+    <rect x="16" y="138" width="90" height="21" rx="5" fill="#12151E" stroke="#282C3C" />
+    <text x="61" y="152" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="9" font-weight="600">Systems Arch</text>
+    <rect x="112" y="138" width="92" height="21" rx="5" fill="#12151E" stroke="#282C3C" />
+    <text x="158" y="152" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="9" font-weight="600">ABI Contracts</text>
+  </g>
+
+  <!-- Pillar 02 -->
+  <g transform="translate(233, 2)">
+    <rect x="0" y="0" width="221" height="174" rx="14" fill="url(#pCardBg)" stroke="#242734" stroke-width="1.4" />
+    <path d="M 18 0.7 L 203 0.7" stroke="url(#pTopRim)" stroke-width="1.5" />
+    <text x="16" y="28" fill="#F59E0B" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.7">02 // TRADING PLATFORMS</text>
+    <text x="16" y="53" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.2" font-weight="700" letter-spacing="-0.2">Execution &amp; Low-Latency</text>
+    <text x="16" y="77" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">Deterministic event-driven</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">execution, market-data feeds,</text>
+    <text x="16" y="111" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">lock-free SPSC &amp; 0-alloc paths.</text>
+    <rect x="16" y="138" width="90" height="21" rx="5" fill="#12151E" stroke="#282C3C" />
+    <text x="61" y="152" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="9" font-weight="600">0-Alloc SPSC</text>
+    <rect x="112" y="138" width="92" height="21" rx="5" fill="#12151E" stroke="#282C3C" />
+    <text x="158" y="152" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="9" font-weight="600">Market Data</text>
+  </g>
+
+  <!-- Pillar 03 -->
+  <g transform="translate(464, 2)">
+    <rect x="0" y="0" width="221" height="174" rx="14" fill="url(#pCardBg)" stroke="#242734" stroke-width="1.4" />
+    <path d="M 18 0.7 L 203 0.7" stroke="url(#pTopRim)" stroke-width="1.5" />
+    <text x="16" y="28" fill="#F59E0B" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.7">03 // QUANT &amp; DATA SCIENCE</text>
+    <text x="16" y="53" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.2" font-weight="700" letter-spacing="-0.2">Quant &amp; Signal Pipelines</text>
+    <text x="16" y="77" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">Statistical modeling, real-time</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">signal/DSP pipelines &amp; zero-copy</text>
+    <text x="16" y="111" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">Python, NumPy &amp; Rust bridges.</text>
+    <rect x="16" y="138" width="90" height="21" rx="5" fill="#12151E" stroke="#282C3C" />
+    <text x="61" y="152" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="9" font-weight="600">Quant Models</text>
+    <rect x="112" y="138" width="92" height="21" rx="5" fill="#12151E" stroke="#282C3C" />
+    <text x="158" y="152" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="9" font-weight="600">Zero-Copy Py</text>
+  </g>
+
+  <!-- Pillar 04 -->
+  <g transform="translate(695, 2)">
+    <rect x="0" y="0" width="223" height="174" rx="14" fill="url(#pCardBg)" stroke="#242734" stroke-width="1.4" />
+    <path d="M 18 0.7 L 205 0.7" stroke="url(#pTopRim)" stroke-width="1.5" />
+    <text x="16" y="28" fill="#F59E0B" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.7">04 // DEVOPS ARCHITECTURE</text>
+    <text x="16" y="53" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.2" font-weight="700" letter-spacing="-0.2">DevOps &amp; Platform SRE</text>
+    <text x="16" y="77" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">Multi-OS build &amp; verification</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">matrices, OIDC zero-secret</text>
+    <text x="16" y="111" fill="#A1A1AA" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2">releases, and production SRE.</text>
+    <rect x="16" y="138" width="90" height="21" rx="5" fill="#12151E" stroke="#282C3C" />
+    <text x="61" y="152" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="9" font-weight="600">OIDC CI/CD</text>
+    <rect x="112" y="138" width="94" height="21" rx="5" fill="#12151E" stroke="#282C3C" />
+    <text x="159" y="152" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="9" font-weight="600">Multi-OS SRE</text>
+  </g>
+</svg>
