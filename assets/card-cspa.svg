@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="448" height="232" viewBox="0 0 448 232" role="img" aria-labelledby="cspa-title cspa-desc">
   <title id="cspa-title">capture-system-or-process-audio — Cross-Platform System, Application &amp; Microphone Audio Capture + Live Mixer</title>
-  <desc id="cspa-desc">Flagship documentation portal card for capture-system-or-process-audio (v1.3.1): WASAPI, PipeWire, PulseAudio, Core Audio Process Taps, and ScreenCaptureKit PCM audio capture for Python 3.11-3.15t, Safe Rust, C++17, C11, and Node.js.</desc>
+  <desc id="cspa-desc">Flagship documentation portal card for capture-system-or-process-audio (v1.4.0): WASAPI, PipeWire, PulseAudio, Core Audio Process Taps, and ScreenCaptureKit PCM audio capture for Python 3.11-3.15t, Safe Rust, C++17, C11, and Node.js.</desc>
   <defs>
     <clipPath id="cspaClip">
       <rect x="1.5" y="1.5" width="445" height="229" rx="16" />
@@ -38,7 +38,7 @@
   <text x="37" y="34" fill="#F59E0B" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">PORTAL 01 // AUDIO ENGINE</text>
 
   <rect id="cspa-version-pill" x="360" y="18" width="66" height="23" rx="11.5" fill="#18130B" stroke="#F59E0B" stroke-opacity="0.55" />
-  <text id="cspa-version-text" x="393" y="33.5" text-anchor="middle" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="11" font-weight="700">v1.3.1</text>
+  <text id="cspa-version-text" x="393" y="33.5" text-anchor="middle" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="11" font-weight="700">v1.4.0</text>
 
   <!-- Title & Value Prop -->
   <text x="22" y="68" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20.5" font-weight="800" letter-spacing="-0.6">capture-system-or-process-audio</text>
